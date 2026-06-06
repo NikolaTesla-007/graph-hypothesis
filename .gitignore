@@ -1,0 +1,43 @@
+# Virtual environments
+build_graph_hypothesis/
+.venv/
+venv/
+env/
+ENV/
+
+# Build / packaging artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Test / coverage artifacts
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Local dev scratch files (not part of the package)
+torch_test.py
+run_example.py
+
+# Submission staging 
+conda-forge/
+pyopensci/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

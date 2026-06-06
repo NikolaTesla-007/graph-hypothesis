@@ -1,0 +1,6 @@
+# requirements.txt
+# Runtime dependencies for graph-hypothesis
+
+networkx>=2.5.0
+numpy>=1.20.0
+tqdm>=4.0.0
